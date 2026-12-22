@@ -1,0 +1,7 @@
+scenario,plan,method,full,retained,possible_no_miss,possible_miss,wednesday_source,wednesday_forecast
+High Tuesday,MW,replay,Daily,Unresolved,1,1,Monday,0
+High Tuesday,MW,archive,Daily,Daily,0,1,Tuesday,1
+Low Tuesday,MW,replay,Two tests,Unresolved,1,1,Monday,0
+Low Tuesday,MW,archive,Two tests,Two tests,1,0,Tuesday,0
+High Tuesday,MT,replay,Daily,Daily,0,1,Tuesday,1
+Low Tuesday,MT,replay,Two tests,Two tests,1,0,Tuesday,0

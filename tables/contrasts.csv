@@ -1,0 +1,9 @@
+panel,case,retained,additional_evidence,verification_question,answer
+a,I,shallow head 10.0 m,deep head 9.9 m,Has deep minus shallow head changed from positive to negative?,1
+b,I,"issue instruction 06:00, peak 4.0 m at 10:00","first reach 07:00, lead 1 h",Was lead shorter than 2 h?,1
+c,I,arithmetic mean 1.0 mg N/L,hourly maximum 3.2 mg N/L,Did any hourly reading exceed 2.0 mg N/L?,1
+d,I,"intake closed, 0 of 5 supply checks positive",2 of 5 river checks positive,Was the target detected in a river check by the closed intake?,1
+a,II,shallow head 10.0 m,deep head 10.1 m,Has deep minus shallow head changed from positive to negative?,0
+b,II,"issue instruction 06:00, peak 4.0 m at 10:00","first reach 09:00, lead 3 h",Was lead shorter than 2 h?,0
+c,II,arithmetic mean 1.0 mg N/L,hourly maximum 1.0 mg N/L,Did any hourly reading exceed 2.0 mg N/L?,0
+d,II,"intake closed, 0 of 5 supply checks positive",0 of 5 river checks positive,Was the target detected in a river check by the closed intake?,0

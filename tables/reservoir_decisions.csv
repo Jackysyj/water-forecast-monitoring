@@ -1,0 +1,3 @@
+delivery,monday,tuesday,wednesday,thursday,full_record_tuesday_onset,possible_onset,possible_no_onset,monday_forecast_onset,decision_time,tuesday_onset_by_deadline
+early,0,1,1,1,1,1,0,0,Friday morning,Confirmed
+late,0,1,1,,1,1,1,0,Friday morning,Unresolved

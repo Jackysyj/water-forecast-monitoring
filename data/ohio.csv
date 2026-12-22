@@ -1,0 +1,3 @@
+beach,period,rule,n,positive,correct_pct,sensitivity_pct,specificity_pct
+Edgewater,2a,Nowcast,31,10,61.3,0.0,90.5
+Edgewater,2a,Persistence,31,10,45.2,20.0,57.1

@@ -1,0 +1,19 @@
+{
+  "status": "Hypothetical system for Fig. 1. Sites are examples, not a geographic co-location, a hydraulic model or a claim about water movement between the study sites.",
+  "sites": [
+    {"number": 1, "name": "Reservoir", "group": "pair", "input": "reservoir_decisions", "record": "surface and deep readings on three consecutive days before crew assignment"},
+    {"number": 2, "name": "Paired wells", "group": "pair", "input": "a", "record": "daily mean heads in the shallow and deep wells on the same datum"},
+    {"number": 3, "name": "River gauge", "group": "summary", "input": "b", "record": "first time stage reaches 3 m and time of the warning instruction"},
+    {"number": 4, "name": "Wastewater plant", "group": "summary", "input": "c", "record": "maximum of the 24 hourly ammonium readings in secondary effluent"},
+    {"number": 5, "name": "River intake", "group": "target", "input": "d", "record": "river checks near the closed intake during the forecast interval"},
+    {"number": 6, "name": "Lake beach", "group": "target", "input": "trial_forecasts", "record": "bacterial result from the morning of the group swim"}
+  ],
+  "links": {
+    "surface_water": ["headwaters", 1, 3, 5, "return_point", 6],
+    "supply_when_open": [5, "supply"],
+    "supply_when_closed": ["reserves", "supply"],
+    "wastewater_return": ["supply", 4, "return_point"],
+    "paired_wells": [2, "shallow", "deep"]
+  },
+  "interpretation": "The layout is schematic. Line widths, locations, separations, depths and bed geometry are for legibility only. No exchange flux or flow direction between aquifer and river is assigned. An intake and return are shown to locate checks, not to attribute any pollutant to a plant. The six decisions are independent and may be made at different times."
+}

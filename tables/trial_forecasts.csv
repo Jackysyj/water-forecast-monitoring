@@ -1,0 +1,19 @@
+scenario,plan,method,day,full_high,retained_high,weather_high,carried_high,source,shared_miss,group_swim
+High Tuesday,MW,replay,Monday,0,0,0,1,Sunday,0,0
+High Tuesday,MW,replay,Tuesday,1,,0,0,Monday,1,1
+High Tuesday,MW,replay,Wednesday,0,0,0,0,Monday,0,0
+High Tuesday,MW,archive,Monday,0,0,0,1,Sunday,0,0
+High Tuesday,MW,archive,Tuesday,1,,0,0,Monday,1,1
+High Tuesday,MW,archive,Wednesday,0,0,0,1,Tuesday,0,0
+Low Tuesday,MW,replay,Monday,0,0,0,1,Sunday,0,0
+Low Tuesday,MW,replay,Tuesday,0,,0,0,Monday,0,1
+Low Tuesday,MW,replay,Wednesday,0,0,0,0,Monday,0,0
+Low Tuesday,MW,archive,Monday,0,0,0,1,Sunday,0,0
+Low Tuesday,MW,archive,Tuesday,0,,0,0,Monday,0,1
+Low Tuesday,MW,archive,Wednesday,0,0,0,0,Tuesday,0,0
+High Tuesday,MT,replay,Monday,0,0,0,1,Sunday,0,0
+High Tuesday,MT,replay,Tuesday,1,1,0,0,Monday,1,1
+High Tuesday,MT,replay,Wednesday,0,,0,1,Tuesday,0,0
+Low Tuesday,MT,replay,Monday,0,0,0,1,Sunday,0,0
+Low Tuesday,MT,replay,Tuesday,0,0,0,0,Monday,0,1
+Low Tuesday,MT,replay,Wednesday,0,,0,0,Tuesday,0,0

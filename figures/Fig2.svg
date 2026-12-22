@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="93.48611111mm" viewBox="0 0 510.236220472 265" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">The mornings both rules missed at Edgewater</title>
+  <desc id="desc">At Edgewater beach, 18 June to 18 July 2008, the Ohio Nowcast classified 19 of 31 mornings correctly and the previous-day rule classified 14 correctly. The two rules missed the same eight mornings above the standard. The previous-day rule alone detected two. Samples were taken on all 31 mornings. Consulting archived laboratory results only where the two rules disagree would leave no direct check of the eight shared misses. The columns group outcomes without identifying dates.</desc>
+  <rect x="0" y="0" width="510.23622" height="265" fill="#ffffff" />
+  <g id="all-mornings">
+    <text x="6" y="13" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="start">a</text>
+    <text x="20" y="13" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="start">Edgewater, Lake Erie</text>
+    <text x="112" y="13" font-family="Arial" font-weight="400" font-size="7.6" fill="#36596c" text-anchor="start">18 June–18 July 2008</text>
+    <rect x="198" y="3" width="98" height="14.5" fill="#e0f1ec" rx="2" />
+    <text x="247" y="13" font-family="Arial" font-weight="700" font-size="7.35" fill="#006267" text-anchor="middle">Nowcast +5 correct calls</text>
+    <rect x="303" y="5.6" width="9" height="9" fill="#006267" id="legend-correct" />
+    <g id="legend-mark-correct" transform="translate(307.5 10.1) scale(1)">
+      <path d="M-2.9 0L-1 2L2.9 -2.4" fill="none" stroke="#ffffff" stroke-width="1.2" />
+    </g>
+    <text x="316" y="13" font-family="Arial" font-weight="400" font-size="7.55" fill="#36596c" text-anchor="start">Correct</text>
+    <rect x="369" y="5.6" width="9" height="9" fill="#f6c66d" id="legend-FP" />
+    <g id="legend-mark-FP" transform="translate(373.5 10.1) scale(1)">
+      <path d="M0 -2.8L3 2.4L-3 2.4Z" fill="none" stroke="#123146" stroke-width="1.05" />
+    </g>
+    <text x="382" y="13" font-family="Arial" font-weight="400" font-size="7.55" fill="#36596c" text-anchor="start">False alarm</text>
+    <rect x="453" y="5.6" width="9" height="9" fill="#ba4927" id="legend-FN" />
+    <g id="legend-mark-FN" transform="translate(457.5 10.1) scale(1)">
+      <path d="M-2.05 -2.05L2.05 2.05M-2.05 2.05L2.05 -2.05" fill="none" stroke="#ffffff" stroke-width="1.15" />
+    </g>
+    <text x="466" y="13" font-family="Arial" font-weight="400" font-size="7.55" fill="#36596c" text-anchor="start">Miss</text>
+    <path d="M6 20 L504 20" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+    <text x="20" y="33" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="start">Forecast rule</text>
+    <text x="266.8" y="33" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle">All 31 mornings</text>
+    <text x="480" y="33" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle">Correct</text>
+    <g id="classification-0">
+      <text x="20" y="50.7" font-family="Arial" font-weight="700" font-size="7.65" fill="#123146" text-anchor="start">Ohio Nowcast</text>
+      <rect x="87" y="40" width="220.4" height="16" fill="#006267" stroke="#ffffff" stroke-width="0.55" id="bar-0-correct" />
+      <g id="bar-mark-0-correct" transform="translate(191.125781 48) scale(1.1)">
+        <path d="M-2.9 0L-1 2L2.9 -2.4" fill="none" stroke="#ffffff" stroke-width="1.2" />
+      </g>
+      <text x="202.02" y="50.8" font-family="Arial" font-weight="700" font-size="8" fill="#ffffff" text-anchor="middle" id="label-0-correct">19</text>
+      <rect x="307.4" y="40" width="23.2" height="16" fill="#f6c66d" stroke="#ffffff" stroke-width="0.55" id="bar-0-FP" />
+      <g id="bar-mark-0-FP" transform="translate(315.150391 48) scale(1.1)">
+        <path d="M0 -2.8L3 2.4L-3 2.4Z" fill="none" stroke="#123146" stroke-width="1.05" />
+      </g>
+      <text x="323.82" y="50.8" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="middle" id="label-0-FP">2</text>
+      <rect x="330.6" y="40" width="116" height="16" fill="#ba4927" stroke="#ffffff" stroke-width="0.55" id="bar-0-FN" />
+      <g id="bar-mark-0-FN" transform="translate(382.525781 48) scale(1.1)">
+        <path d="M-2.05 -2.05L2.05 2.05M-2.05 2.05L2.05 -2.05" fill="none" stroke="#ffffff" stroke-width="1.15" />
+      </g>
+      <text x="393.42" y="50.8" font-family="Arial" font-weight="700" font-size="8" fill="#ffffff" text-anchor="middle" id="label-0-FN">10</text>
+      <text x="480" y="50.8" font-family="Arial" font-weight="700" font-size="8" fill="#006267" text-anchor="middle" id="correct-0">19/31</text>
+    </g>
+    <g id="classification-1">
+      <text x="20" y="73.7" font-family="Arial" font-weight="700" font-size="7.65" fill="#123146" text-anchor="start">Previous day</text>
+      <rect x="87" y="63" width="162.4" height="16" fill="#006267" stroke="#ffffff" stroke-width="0.55" id="bar-1-correct" />
+      <g id="bar-mark-1-correct" transform="translate(162.125781 71) scale(1.1)">
+        <path d="M-2.9 0L-1 2L2.9 -2.4" fill="none" stroke="#ffffff" stroke-width="1.2" />
+      </g>
+      <text x="173.02" y="73.8" font-family="Arial" font-weight="700" font-size="8" fill="#ffffff" text-anchor="middle" id="label-1-correct">14</text>
+      <rect x="249.4" y="63" width="104.4" height="16" fill="#f6c66d" stroke="#ffffff" stroke-width="0.55" id="bar-1-FP" />
+      <g id="bar-mark-1-FP" transform="translate(297.750391 71) scale(1.1)">
+        <path d="M0 -2.8L3 2.4L-3 2.4Z" fill="none" stroke="#123146" stroke-width="1.05" />
+      </g>
+      <text x="306.42" y="73.8" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="middle" id="label-1-FP">9</text>
+      <rect x="353.8" y="63" width="92.8" height="16" fill="#ba4927" stroke="#ffffff" stroke-width="0.55" id="bar-1-FN" />
+      <g id="bar-mark-1-FN" transform="translate(396.350391 71) scale(1.1)">
+        <path d="M-2.05 -2.05L2.05 2.05M-2.05 2.05L2.05 -2.05" fill="none" stroke="#ffffff" stroke-width="1.15" />
+      </g>
+      <text x="405.02" y="73.8" font-family="Arial" font-weight="700" font-size="8" fill="#ffffff" text-anchor="middle" id="label-1-FN">8</text>
+      <text x="480" y="73.8" font-family="Arial" font-weight="700" font-size="8" fill="#006267" text-anchor="middle" id="correct-1">14/31</text>
+    </g>
+  </g>
+  <g id="above-standard">
+    <text x="6" y="99" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="start">b</text>
+    <text x="20" y="99" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="start">10 mornings above the standard</text>
+    <g transform="translate(363 96.3) scale(0.8)">
+      <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+      <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+    </g>
+    <text x="372" y="99" font-family="Arial" font-weight="400" font-size="7.55" fill="#36596c" text-anchor="start">Missed</text>
+    <g transform="translate(438 96.3) scale(0.8)">
+      <circle cx="0" cy="0" r="6.8" fill="#006267" />
+      <path d="M-3.25 0L-1 2.47L3.3 -2.6" fill="none" stroke="#ffffff" stroke-width="1.73" />
+    </g>
+    <text x="447" y="99" font-family="Arial" font-weight="400" font-size="7.55" fill="#36596c" text-anchor="start">Detected</text>
+    <path d="M6 106 L504 106" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+    <text x="20" y="120" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="start">Forecast rule</text>
+    <text x="480" y="120" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle">Detected</text>
+    <text x="222.7" y="120" font-family="Arial" font-weight="700" font-size="7.7" fill="#ba4927" text-anchor="middle" id="group-0">8 missed by both</text>
+    <path d="M87 129 L87 125 L358.4 125 L358.4 129" fill="none" stroke="#ba4927" stroke-width="0.8" />
+    <path d="M103 142 L103 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M137.2 142 L137.2 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M171.4 142 L171.4 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M205.6 142 L205.6 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M239.8 142 L239.8 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M274 142 L274 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M308.2 142 L308.2 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M342.4 142 L342.4 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <text x="410.3" y="120" font-family="Arial" font-weight="700" font-size="7.7" fill="#36596c" text-anchor="middle" id="group-1">2 flagged by one</text>
+    <path d="M374 129 L374 125 L446.6 125 L446.6 129" fill="none" stroke="#36596c" stroke-width="0.8" />
+    <path d="M391 142 L391 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <path d="M428 142 L428 168" fill="none" stroke="#b5cad2" stroke-width="0.8" />
+    <text x="20" y="143.7" font-family="Arial" font-weight="700" font-size="7.65" fill="#123146" text-anchor="start">Ohio Nowcast</text>
+    <text x="480" y="143.8" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="middle" id="detected-0">0/10</text>
+    <g id="detection-row-0">
+      <g id="detection-0-0-0" transform="translate(103 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-0-1" transform="translate(137.2 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-0-2" transform="translate(171.4 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-0-3" transform="translate(205.6 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-0-4" transform="translate(239.8 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-0-5" transform="translate(274 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-0-6" transform="translate(308.2 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-0-7" transform="translate(342.4 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-1-0" transform="translate(391 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-0-1-1" transform="translate(428 141) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+    </g>
+    <text x="20" y="170.7" font-family="Arial" font-weight="700" font-size="7.65" fill="#123146" text-anchor="start">Previous day</text>
+    <text x="480" y="170.8" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="middle" id="detected-1">2/10</text>
+    <g id="detection-row-1">
+      <g id="detection-1-0-0" transform="translate(103 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-0-1" transform="translate(137.2 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-0-2" transform="translate(171.4 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-0-3" transform="translate(205.6 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-0-4" transform="translate(239.8 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-0-5" transform="translate(274 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-0-6" transform="translate(308.2 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-0-7" transform="translate(342.4 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.35" fill="#fff1e8" stroke="#ba4927" stroke-width="0.9" />
+        <path d="M-2.23 -2.23L2.23 2.23M-2.23 2.23L2.23 -2.23" fill="none" stroke="#ba4927" stroke-width="1.55" />
+      </g>
+      <g id="detection-1-1-0" transform="translate(391 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.8" fill="#006267" />
+        <path d="M-3.25 0L-1 2.47L3.3 -2.6" fill="none" stroke="#ffffff" stroke-width="1.73" />
+      </g>
+      <g id="detection-1-1-1" transform="translate(428 168) scale(1.21)">
+        <circle cx="0" cy="0" r="6.8" fill="#006267" />
+        <path d="M-3.25 0L-1 2.47L3.3 -2.6" fill="none" stroke="#ffffff" stroke-width="1.73" />
+      </g>
+    </g>
+  </g>
+  <g id="hypothetical-checks">
+    <text x="6" y="195" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="start">c</text>
+    <text x="20" y="195" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="start">If a review checks only disagreements</text>
+    <text x="192" y="195" font-family="Arial" font-weight="400" font-size="7.6" fill="#36596c" text-anchor="start">Same 10 exceedances</text>
+    <g id="archive-icon-skipped" transform="translate(363 192.4) scale(0.95)">
+      <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+    </g>
+    <text x="372" y="195" font-family="Arial" font-weight="400" font-size="7.55" fill="#36596c" text-anchor="start" id="archive-key-skipped">Result skipped</text>
+    <g id="archive-icon-consulted" transform="translate(438 192.4) scale(0.9)">
+      <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+      <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+      <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+    </g>
+    <text x="447" y="195" font-family="Arial" font-weight="400" font-size="7.55" fill="#36596c" text-anchor="start" id="archive-key-consulted">Result checked</text>
+    <path d="M6 202 L504 202" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+    <text x="20" y="226" font-family="Arial" font-weight="700" font-size="7.65" fill="#123146" text-anchor="start" id="archive-row">Results checked</text>
+    <text x="480" y="215" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle" id="archive-total-heading">Checked</text>
+    <text x="480" y="229" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="middle" id="checked-total">2/10</text>
+    <g id="checks-0">
+      <g id="check-0-0" transform="translate(103 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <g id="check-0-1" transform="translate(137.2 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <g id="check-0-2" transform="translate(171.4 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <g id="check-0-3" transform="translate(205.6 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <g id="check-0-4" transform="translate(239.8 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <g id="check-0-5" transform="translate(274 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <g id="check-0-6" transform="translate(308.2 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <g id="check-0-7" transform="translate(342.4 223) scale(1.33)">
+        <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+      </g>
+      <path d="M87 237 L87 241 L358.4 241 L358.4 237" fill="none" stroke="#ba4927" stroke-width="0.8" />
+      <text x="222.7" y="254" font-family="Arial" font-weight="700" font-size="8" fill="#ba4927" text-anchor="middle" id="checked-0">0 of 8 shared misses checked</text>
+    </g>
+    <g id="checks-1">
+      <g id="check-1-0" transform="translate(391 223) scale(1.33)">
+        <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+        <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+        <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+      </g>
+      <g id="check-1-1" transform="translate(428 223) scale(1.33)">
+        <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+        <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+        <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+      </g>
+      <path d="M374 237 L374 241 L446.6 241 L446.6 237" fill="none" stroke="#135a8e" stroke-width="0.8" />
+      <text x="410.3" y="254" font-family="Arial" font-weight="700" font-size="8" fill="#135a8e" text-anchor="middle" id="checked-1">2 of 2 checked</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "status": "Hypothetical pairs for Figure 1. No field observations or operational limits.",
+  "a": {
+    "head_units": "m on a common datum, daily means",
+    "previous_day": {"shallow": 10.0, "deep": 10.1},
+    "shallow": 10.0,
+    "deep": [9.9, 10.1]
+  },
+  "b": {
+    "instruction_hour": 6,
+    "stage_m": 3.0,
+    "comparison_lead_hours": 2,
+    "hours": [6, 7, 8, 9, 10, 11],
+    "stage_records_m": [
+      [2.2, 3.0, 3.5, 3.8, 4.0, 3.5],
+      [2.2, 2.3, 2.6, 3.0, 4.0, 3.5]
+    ]
+  },
+  "c": {
+    "variable": "ammonium nitrogen in secondary effluent, mg N per litre",
+    "screen_mg_n_per_l": 2.0,
+    "hours": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
+    "hourly_mg_n_per_l": [
+      [0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 2.0, 3.2, 2.0, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8, 0.8],
+      [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+    ]
+  },
+  "d": {
+    "status": "The intake is closed and reserves are in use. 1 = target detected, 0 = not detected on this check.",
+    "checks": [1, 2, 3, 4, 5],
+    "supply": [0, 0, 0, 0, 0],
+    "river_beside_intake": [[0, 0, 1, 1, 0], [0, 0, 0, 0, 0]]
+  }
+}

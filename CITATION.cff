@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of the dataset and code that you used."
+type: dataset
+title: "Data and code for The freshwater observations that forecasts cannot replace"
+authors:
+  - given-names: Siyuan
+    family-names: Jiang
+    affiliation: Lanzhou University
+    orcid: "https://orcid.org/0009-0003-9109-8882"
+  - given-names: Ying
+    family-names: Yang
+    affiliation: Lanzhou University
+version: "v1.0.0"
+repository-code: "https://github.com/Jackysyj/water-forecast-monitoring"
+license-url: "https://github.com/Jackysyj/water-forecast-monitoring/blob/v1.0.0/LICENSES.md"

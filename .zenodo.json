@@ -1,0 +1,28 @@
+{
+  "title": "Data and code for The freshwater observations that forecasts cannot replace",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Jiang, Siyuan",
+      "affiliation": "Lanzhou University",
+      "orcid": "0009-0003-9109-8882"
+    },
+    {
+      "name": "Yang, Ying",
+      "affiliation": "Lanzhou University"
+    }
+  ],
+  "description": "<p>Reproducible calculations and figures for comparing freshwater monitoring plans. The package includes published aggregate counts for Edgewater beach on Lake Erie, hypothetical examples across a catchment, and worked decisions about beach sampling and reservoir monitoring. No new field measurements or individual event dates are inferred from the published counts.</p><p>Five input files and Python scripts reproduce ten tables and three figures. The source register documents the evidence and its limits. Original data compilations, figures and documentation are available under CC BY 4.0. The scripts are under the MIT License. Rights in third-party materials remain with their respective holders.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "freshwater monitoring",
+    "forecast verification",
+    "water quality",
+    "sampling design",
+    "reservoir stratification",
+    "decision making"
+  ],
+  "version": "v1.0.0"
+}

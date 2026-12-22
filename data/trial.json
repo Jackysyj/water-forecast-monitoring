@@ -1,0 +1,10 @@
+{
+  "basis": "Hypothetical. Tests are optional additions to all required safety monitoring. Information through Wednesday is reviewed at noon on Thursday.",
+  "days": ["Monday","Tuesday","Wednesday"],
+  "last_before_trial": ["Sunday",1],
+  "weather": [0,0,0],
+  "activity_day": "Tuesday",
+  "next_week": "Test daily over the same three mornings if both forecasts miss an exceedance on the group swim morning. Otherwise two tests suffice under this rule.",
+  "plans": {"MW": [1,0,1], "MT": [1,1,0]},
+  "examples": {"High Tuesday":[0,1,0], "Low Tuesday":[0,0,0]}
+}

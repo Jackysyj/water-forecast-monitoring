@@ -1,0 +1,4 @@
+scope,basis,shared_false_alarms,nowcast_only_false_alarms,persistence_only_false_alarms,shared_true_negatives,nowcast_only_high,persistence_only_high,all_disagreements,agreement_mornings,correct_margin_on_disagreements
+additional_check,compatible_aggregate,0,2,9,10,2,11,13,18,5
+additional_check,compatible_aggregate,1,1,8,11,1,10,11,20,5
+additional_check,compatible_aggregate,2,0,7,12,0,9,9,22,5

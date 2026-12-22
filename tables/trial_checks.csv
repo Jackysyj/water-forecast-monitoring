@@ -1,0 +1,33 @@
+plan,rule,monday,tuesday,wednesday,full,retained
+MW,Tuesday,0,0,0,Two tests,Unresolved
+MW,Any day,0,0,0,Two tests,Unresolved
+MW,Tuesday,0,0,1,Two tests,Unresolved
+MW,Any day,0,0,1,Daily,Daily
+MW,Tuesday,0,1,0,Daily,Unresolved
+MW,Any day,0,1,0,Daily,Unresolved
+MW,Tuesday,0,1,1,Daily,Unresolved
+MW,Any day,0,1,1,Daily,Daily
+MW,Tuesday,1,0,0,Two tests,Two tests
+MW,Any day,1,0,0,Two tests,Two tests
+MW,Tuesday,1,0,1,Two tests,Two tests
+MW,Any day,1,0,1,Two tests,Two tests
+MW,Tuesday,1,1,0,Two tests,Two tests
+MW,Any day,1,1,0,Two tests,Two tests
+MW,Tuesday,1,1,1,Two tests,Two tests
+MW,Any day,1,1,1,Two tests,Two tests
+MT,Tuesday,0,0,0,Two tests,Two tests
+MT,Any day,0,0,0,Two tests,Unresolved
+MT,Tuesday,0,0,1,Two tests,Two tests
+MT,Any day,0,0,1,Daily,Unresolved
+MT,Tuesday,0,1,0,Daily,Daily
+MT,Any day,0,1,0,Daily,Daily
+MT,Tuesday,0,1,1,Daily,Daily
+MT,Any day,0,1,1,Daily,Daily
+MT,Tuesday,1,0,0,Two tests,Two tests
+MT,Any day,1,0,0,Two tests,Unresolved
+MT,Tuesday,1,0,1,Two tests,Two tests
+MT,Any day,1,0,1,Daily,Unresolved
+MT,Tuesday,1,1,0,Two tests,Two tests
+MT,Any day,1,1,0,Two tests,Two tests
+MT,Tuesday,1,1,1,Two tests,Two tests
+MT,Any day,1,1,1,Two tests,Two tests

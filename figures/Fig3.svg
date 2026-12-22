@@ -1,0 +1,392 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="116.41666667mm" viewBox="0 0 510.236220472 330" role="img" aria-labelledby="title desc" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">The observations that let a manager act in time</title>
+  <desc id="desc">A hypothetical Beach swim on Tuesday. Both forecasts predict low counts. A shared miss that morning calls for daily testing on Monday to Wednesday of the following week. With tests on Monday and Wednesday, a high and a low Tuesday produce identical evidence. With tests on Monday and Tuesday the two cases give different decisions, matching the full record. In the high Tuesday case, a report hidden after the fact leaves a clue in Wednesday's old forecast. Not taking the sample removes the clue. In a separate hypothetical reservoir example, Thursday completes a three-day density sequence. If that last pair of readings arrives after staffing decisions on Friday, the missed onset cannot be established by the deadline.</desc>
+  <rect x="0" y="0" width="510.23622" height="330" fill="#ffffff" />
+  <text x="6" y="13.4" font-family="Arial" font-weight="700" font-size="8.7" fill="#123146" text-anchor="start" id="panel-a">a</text>
+  <g id="group-swim" transform="translate(30 10.4)">
+    <circle cx="5" cy="-3" r="2.45" fill="#006267" />
+    <path d="M-7 2L0-1L-4-5L-8-3" fill="none" stroke="#006267" stroke-width="1.8" />
+    <path d="M0-1L4 1" fill="none" stroke="#006267" stroke-width="2" />
+    <path d="M-10 3q2 -1.9 4 0t4 0t4 0t4 0t4 0M-10 6q2 -1.9 4 0t4 0t4 0t4 0t4 0" fill="none" stroke="#135a8e" stroke-width="1.05" />
+  </g>
+  <text x="46" y="13.4" font-family="Arial" font-weight="700" font-size="8.25" fill="#123146" text-anchor="start">Beach swim on Tuesday</text>
+  <g id="weather" transform="translate(195 10.5)">
+    <circle cx="2" cy="-2" r="3.25" fill="#f6c66d" stroke="#36596c" stroke-width="0.6" />
+    <path d="M2-7v-1M6-6l1-1M7-2h1M-2-6l-1-1" fill="none" stroke="#36596c" stroke-width="0.8" />
+    <path d="M-6 4a2.6 2.6 0 0 1 -.4-5a4 4 0 0 1 7.9.4a2.6 2.6 0 0 1 .6 5Z" fill="#ffffff" stroke="#135a8e" stroke-width="1" />
+    <path d="M-5 6l-.6 1M-2 6l-.6 1M1 6l-.6 1" fill="none" stroke="#135a8e" stroke-width="0.85" />
+  </g>
+  <text x="208" y="13.4" font-family="Arial" font-weight="400" font-size="7.7" fill="#36596c" text-anchor="start">Weather model</text>
+  <g id="carry" transform="translate(348 10.5)">
+    <path d="M-8 2.5q2.2-6 10-6h2" fill="none" stroke="#135a8e" stroke-width="1.6" />
+    <path d="M1-7l3.5 3.5L1 0" fill="none" stroke="#135a8e" stroke-width="1.4" />
+    <circle cx="4" cy="4" r="1.5" fill="#006267" />
+    <circle cx="-2" cy="4" r="1.5" fill="#135a8e" />
+  </g>
+  <text x="362" y="13.4" font-family="Arial" font-weight="400" font-size="7.7" fill="#36596c" text-anchor="start">Carry-forward rule</text>
+  <rect x="278" y="3.5" width="31" height="14" fill="#eaf3fa" rx="2" />
+  <text x="293.5" y="13.4" font-family="Arial" font-weight="700" font-size="8" fill="#135a8e" text-anchor="middle" id="tue-pred-0">Low</text>
+  <rect x="444" y="3.5" width="31" height="14" fill="#eaf3fa" rx="2" />
+  <text x="459.5" y="13.4" font-family="Arial" font-weight="700" font-size="8" fill="#135a8e" text-anchor="middle" id="tue-pred-1">Low</text>
+  <path d="M6 21 L504 21" fill="none" stroke="#627c89" stroke-width="0.62" />
+  <g id="thurs" transform="translate(12.5 32) scale(0.9)">
+    <circle cx="0" cy="0" r="5.35" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-4.2 0h.7M4.2 0h-.7M0 4.2v-.7" fill="none" stroke="#135a8e" stroke-width="0.78" />
+    <path d="M0 0v-4.15" fill="none" stroke="#123146" stroke-width="0.86" id="thurs-minute" />
+    <path d="M0 0v-2.75" fill="none" stroke="#123146" stroke-width="1.5" id="thurs-hour" />
+    <circle cx="0" cy="0" r="0.96" fill="#135a8e" />
+  </g>
+  <text x="22" y="34.8" font-family="Arial" font-weight="700" font-size="7.55" fill="#123146" text-anchor="start">Thursday noon</text>
+  <text x="85" y="34.8" font-family="Arial" font-weight="400" font-size="7.5" fill="#36596c" text-anchor="start">Set next week’s testing schedule</text>
+  <g id="available" transform="translate(365 32) scale(0.77)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="373" y="34.8" font-family="Arial" font-weight="400" font-size="7.25" fill="#36596c" text-anchor="start">Test result</text>
+  <g id="absent" transform="translate(434 32) scale(0.98)">
+    <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+  </g>
+  <text x="441" y="34.8" font-family="Arial" font-weight="400" font-size="7.25" fill="#36596c" text-anchor="start">Test omitted</text>
+  <rect x="6" y="42" width="162" height="17" fill="#123146" />
+  <text x="87" y="53.7" font-family="Arial" font-weight="700" font-size="7.8" fill="#ffffff" text-anchor="middle" id="plan-all">Full trial record</text>
+  <text x="21" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Mon</text>
+  <text x="50" y="69.9" font-family="Arial" font-weight="700" font-size="7.1" fill="#36596c" text-anchor="middle">Tue</text>
+  <text x="79" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Wed</text>
+  <text x="136" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Next week</text>
+  <path d="M6 74 L168 74" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <g id="all-0-vial-0" transform="translate(12.6 85.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="25" y="88.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="all-0-result-0">Low</text>
+  <g id="all-0-vial-1" transform="translate(41.6 85.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="54" y="88.45" font-family="Arial" font-weight="700" font-size="7.2" fill="#ac3f21" text-anchor="middle" id="all-0-result-1">High</text>
+  <g id="all-0-vial-2" transform="translate(70.6 85.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="83" y="88.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="all-0-result-2">Low</text>
+  <g id="all-0-arrow">
+    <path d="M95 86 L101.5 86" fill="none" stroke="#36596c" stroke-width="0.92" />
+    <path d="M104 86 L99.75 84 L99.75 88Z" fill="#36596c" />
+  </g>
+  <text x="136" y="88.55" font-family="Arial" font-weight="700" font-size="7.65" fill="#123146" text-anchor="middle" id="all-0-action">Daily</text>
+  <g id="all-1-vial-0" transform="translate(12.6 115.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="25" y="118.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="all-1-result-0">Low</text>
+  <g id="all-1-vial-1" transform="translate(41.6 115.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="54" y="118.45" font-family="Arial" font-weight="700" font-size="7.2" fill="#123146" text-anchor="middle" id="all-1-result-1">Low</text>
+  <g id="all-1-vial-2" transform="translate(70.6 115.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="83" y="118.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="all-1-result-2">Low</text>
+  <g id="all-1-arrow">
+    <path d="M95 116 L101.5 116" fill="none" stroke="#36596c" stroke-width="0.92" />
+    <path d="M104 116 L99.75 114 L99.75 118Z" fill="#36596c" />
+  </g>
+  <text x="136" y="118.55" font-family="Arial" font-weight="700" font-size="7.65" fill="#123146" text-anchor="middle" id="all-1-action">Two tests</text>
+  <path d="M6 101 L168 101" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <rect x="174" y="42" width="162" height="17" fill="#fbe5d6" />
+  <text x="255" y="53.7" font-family="Arial" font-weight="700" font-size="7.8" fill="#92421c" text-anchor="middle" id="plan-MW">Monday and Wednesday</text>
+  <text x="189" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Mon</text>
+  <text x="218" y="69.9" font-family="Arial" font-weight="700" font-size="7.1" fill="#36596c" text-anchor="middle">Tue</text>
+  <text x="247" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Wed</text>
+  <text x="304" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Next week</text>
+  <path d="M174 74 L336 74" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <rect x="174" y="75.4" width="162" height="21.4" fill="#fff1e6" rx="1" />
+  <g id="MW-0-vial-0" transform="translate(180.6 85.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="193" y="88.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="MW-0-result-0">Low</text>
+  <g id="MW-0-vial-1" transform="translate(218 85.8) scale(1.04)">
+    <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+  </g>
+  <g id="MW-0-vial-2" transform="translate(238.6 85.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="251" y="88.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="MW-0-result-2">Low</text>
+  <g id="MW-0-arrow">
+    <path d="M263 86 L269.5 86" fill="none" stroke="#92421c" stroke-width="0.92" />
+    <path d="M272 86 L267.75 84 L267.75 88Z" fill="#92421c" />
+  </g>
+  <text x="304" y="88.55" font-family="Arial" font-weight="700" font-size="7.65" fill="#92421c" text-anchor="middle" id="MW-0-action">Unresolved</text>
+  <rect x="174" y="105.4" width="162" height="21.4" fill="#fff1e6" rx="1" />
+  <g id="MW-1-vial-0" transform="translate(180.6 115.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="193" y="118.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="MW-1-result-0">Low</text>
+  <g id="MW-1-vial-1" transform="translate(218 115.8) scale(1.04)">
+    <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+  </g>
+  <g id="MW-1-vial-2" transform="translate(238.6 115.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="251" y="118.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="MW-1-result-2">Low</text>
+  <g id="MW-1-arrow">
+    <path d="M263 116 L269.5 116" fill="none" stroke="#92421c" stroke-width="0.92" />
+    <path d="M272 116 L267.75 114 L267.75 118Z" fill="#92421c" />
+  </g>
+  <text x="304" y="118.55" font-family="Arial" font-weight="700" font-size="7.65" fill="#92421c" text-anchor="middle" id="MW-1-action">Unresolved</text>
+  <path d="M174 101 L336 101" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <rect x="342" y="42" width="162" height="17" fill="#ddf0eb" />
+  <text x="423" y="53.7" font-family="Arial" font-weight="700" font-size="7.8" fill="#006267" text-anchor="middle" id="plan-MT">Monday and Tuesday</text>
+  <text x="357" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Mon</text>
+  <text x="386" y="69.9" font-family="Arial" font-weight="700" font-size="7.1" fill="#36596c" text-anchor="middle">Tue</text>
+  <text x="415" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Wed</text>
+  <text x="472" y="69.9" font-family="Arial" font-weight="400" font-size="7.1" fill="#36596c" text-anchor="middle">Next week</text>
+  <path d="M342 74 L504 74" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <rect x="342" y="75.4" width="162" height="21.4" fill="#e5f3ef" rx="1" />
+  <g id="MT-0-vial-0" transform="translate(348.6 85.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="361" y="88.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="MT-0-result-0">Low</text>
+  <g id="MT-0-vial-1" transform="translate(377.6 85.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="390" y="88.45" font-family="Arial" font-weight="700" font-size="7.2" fill="#ac3f21" text-anchor="middle" id="MT-0-result-1">High</text>
+  <g id="MT-0-vial-2" transform="translate(415 85.8) scale(1.04)">
+    <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+  </g>
+  <g id="MT-0-arrow">
+    <path d="M431 86 L437.5 86" fill="none" stroke="#006267" stroke-width="0.92" />
+    <path d="M440 86 L435.75 84 L435.75 88Z" fill="#006267" />
+  </g>
+  <text x="472" y="88.55" font-family="Arial" font-weight="700" font-size="7.65" fill="#006267" text-anchor="middle" id="MT-0-action">Daily</text>
+  <rect x="342" y="105.4" width="162" height="21.4" fill="#e5f3ef" rx="1" />
+  <g id="MT-1-vial-0" transform="translate(348.6 115.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="361" y="118.45" font-family="Arial" font-weight="400" font-size="7.2" fill="#123146" text-anchor="middle" id="MT-1-result-0">Low</text>
+  <g id="MT-1-vial-1" transform="translate(377.6 115.8) scale(0.79)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="390" y="118.45" font-family="Arial" font-weight="700" font-size="7.2" fill="#123146" text-anchor="middle" id="MT-1-result-1">Low</text>
+  <g id="MT-1-vial-2" transform="translate(415 115.8) scale(1.04)">
+    <circle cx="0" cy="0" r="3.24" fill="#ffffff" stroke="#627c89" stroke-width="1.05" />
+  </g>
+  <g id="MT-1-arrow">
+    <path d="M431 116 L437.5 116" fill="none" stroke="#006267" stroke-width="0.92" />
+    <path d="M440 116 L435.75 114 L435.75 118Z" fill="#006267" />
+  </g>
+  <text x="472" y="118.55" font-family="Arial" font-weight="700" font-size="7.65" fill="#006267" text-anchor="middle" id="MT-1-action">Two tests</text>
+  <path d="M342 101 L504 101" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <path d="M6 132 L504 132" fill="none" stroke="#627c89" stroke-width="0.7" />
+  <text x="6" y="146" font-family="Arial" font-weight="700" font-size="8.7" fill="#123146" text-anchor="start" id="panel-b">b</text>
+  <text x="20" y="146" font-family="Arial" font-weight="700" font-size="8.1" fill="#123146" text-anchor="start">Monday and Wednesday tests, Tuesday high</text>
+  <text x="504" y="146" font-family="Arial" font-weight="400" font-size="7.45" fill="#36596c" text-anchor="end">Both reviews omit Tuesday’s report</text>
+  <path d="M6 152 L504 152" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <text x="64" y="164" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle" id="time-heading-0">Tuesday</text>
+  <text x="189" y="164" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle" id="time-heading-1">Latest test used</text>
+  <text x="308" y="164" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle" id="time-heading-2">Wednesday carry-forward forecast</text>
+  <text x="452" y="164" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle" id="time-heading-3">Thursday noon</text>
+  <g id="clock-b" transform="translate(414 161.2) scale(0.75)">
+    <circle cx="0" cy="0" r="5.35" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-4.2 0h.7M4.2 0h-.7M0 4.2v-.7" fill="none" stroke="#135a8e" stroke-width="0.78" />
+    <path d="M0 0v-4.15" fill="none" stroke="#123146" stroke-width="0.86" id="clock-b-minute" />
+    <path d="M0 0v-2.75" fill="none" stroke="#123146" stroke-width="1.5" id="clock-b-hour" />
+    <circle cx="0" cy="0" r="0.96" fill="#135a8e" />
+  </g>
+  <rect x="258" y="170" width="100" height="63" fill="#eaf3fa" rx="1.2" id="wednesday-field" />
+  <g transform="translate(16 184)">
+    <path d="M-5.2 -7.3H1L5.2 -3.1V7.3H-5.2Z" fill="#ffffff" stroke="#36596c" stroke-width="0.85" />
+    <path d="M1 -7.3V-3.1H5.2M-2.9 -1H2.9M-2.9 1.5H2.9M-2.9 4H.8" fill="none" stroke="#36596c" stroke-width="0.78" />
+    <path d="M-6.6 6.8L6.6 -6.8" fill="none" stroke="#ffffff" stroke-width="2.5" />
+    <path d="M-6.6 6.8L6.6 -6.8" fill="none" stroke="#ac3f21" stroke-width="1.38" />
+  </g>
+  <text x="30" y="182.8" font-family="Arial" font-weight="700" font-size="7.55" fill="#123146" text-anchor="start" id="timing-archive-method">Hide the report only</text>
+  <text x="30" y="193" font-family="Arial" font-weight="400" font-size="7.2" fill="#92421c" text-anchor="start" id="timing-archive-type">Incorrect replay</text>
+  <g id="timing-archive-arrow-0">
+    <path d="M119 184 L140.5 184" fill="none" stroke="#92421c" stroke-width="0.92" stroke-dasharray="2.7 2" />
+    <path d="M143 184 L138.75 182 L138.75 186Z" fill="#92421c" />
+  </g>
+  <g id="timing-archive-arrow-1">
+    <path d="M226 184 L249.5 184" fill="none" stroke="#92421c" stroke-width="0.92" stroke-dasharray="2.7 2" />
+    <path d="M252 184 L247.75 182 L247.75 186Z" fill="#92421c" />
+  </g>
+  <g id="timing-archive-arrow-2">
+    <path d="M364 184 L385.5 184" fill="none" stroke="#92421c" stroke-width="0.92" stroke-dasharray="2.7 2" />
+    <path d="M388 184 L383.75 182 L383.75 186Z" fill="#92421c" />
+  </g>
+  <g id="timing-archive-sample" transform="translate(159 184) scale(1)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="170" y="182.6" font-family="Arial" font-weight="700" font-size="7.6" fill="#123146" text-anchor="start" id="timing-archive-source">Tuesday</text>
+  <text x="170" y="193" font-family="Arial" font-weight="700" font-size="7.55" fill="#ac3f21" text-anchor="start" id="timing-archive-value">High</text>
+  <text x="308" y="182.5" font-family="Arial" font-weight="700" font-size="8" fill="#ac3f21" text-anchor="middle" id="timing-archive-forecast">High</text>
+  <text x="308" y="193" font-family="Arial" font-weight="400" font-size="7.25" fill="#135a8e" text-anchor="middle" id="timing-archive-version">Old forecast</text>
+  <text x="450" y="182.6" font-family="Arial" font-weight="700" font-size="7.55" fill="#92421c" text-anchor="middle" id="timing-archive-status">Appears resolved</text>
+  <text x="450" y="193" font-family="Arial" font-weight="400" font-size="7.35" fill="#123146" text-anchor="middle" id="timing-archive-decision">Daily</text>
+  <g transform="translate(16 218)">
+    <g transform="translate(0 0) scale(1)">
+      <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+      <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+      <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+    </g>
+    <path d="M-6.6 6.8L6.6 -6.8" fill="none" stroke="#ffffff" stroke-width="2.5" />
+    <path d="M-6.6 6.8L6.6 -6.8" fill="none" stroke="#ac3f21" stroke-width="1.38" />
+  </g>
+  <text x="30" y="216.8" font-family="Arial" font-weight="700" font-size="7.55" fill="#123146" text-anchor="start" id="timing-replay-method">Skip the test</text>
+  <text x="30" y="227" font-family="Arial" font-weight="400" font-size="7.2" fill="#135a8e" text-anchor="start" id="timing-replay-type">Proposed schedule</text>
+  <g id="timing-replay-arrow-0">
+    <path d="M119 218 L140.5 218" fill="none" stroke="#135a8e" stroke-width="0.92" />
+    <path d="M143 218 L138.75 216 L138.75 220Z" fill="#135a8e" />
+  </g>
+  <g id="timing-replay-arrow-1">
+    <path d="M226 218 L249.5 218" fill="none" stroke="#135a8e" stroke-width="0.92" />
+    <path d="M252 218 L247.75 216 L247.75 220Z" fill="#135a8e" />
+  </g>
+  <g id="timing-replay-arrow-2">
+    <path d="M364 218 L385.5 218" fill="none" stroke="#135a8e" stroke-width="0.92" />
+    <path d="M388 218 L383.75 216 L383.75 220Z" fill="#135a8e" />
+  </g>
+  <g id="timing-replay-sample" transform="translate(159 218) scale(1)">
+    <path d="M-3 -4.8v8.8a3 3 0 0 0 6 0v-8.8Z" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-1.9 -0.9Q-1.1 -1.35 0 -0.9T1.9 -0.9V4a1.9 1.9 0 0 1 -3.8 0Z" fill="#006267" />
+    <rect x="-3.9" y="-7.5" width="7.8" height="3.1" fill="#135a8e" rx="0.58" />
+  </g>
+  <text x="170" y="216.6" font-family="Arial" font-weight="700" font-size="7.6" fill="#123146" text-anchor="start" id="timing-replay-source">Monday</text>
+  <text x="170" y="227" font-family="Arial" font-weight="700" font-size="7.55" fill="#123146" text-anchor="start" id="timing-replay-value">Low</text>
+  <text x="308" y="216.5" font-family="Arial" font-weight="700" font-size="8" fill="#123146" text-anchor="middle" id="timing-replay-forecast">Low</text>
+  <text x="308" y="227" font-family="Arial" font-weight="400" font-size="7.25" fill="#135a8e" text-anchor="middle" id="timing-replay-version">Recomputed</text>
+  <text x="450" y="216.6" font-family="Arial" font-weight="700" font-size="7.55" fill="#135a8e" text-anchor="middle" id="timing-replay-status">No Tuesday result</text>
+  <text x="450" y="227" font-family="Arial" font-weight="400" font-size="7.35" fill="#123146" text-anchor="middle" id="timing-replay-decision">Unresolved</text>
+  <path d="M6 201 L504 201" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <path d="M6 237 L504 237" fill="none" stroke="#627c89" stroke-width="0.74" />
+  <text x="6" y="251" font-family="Arial" font-weight="700" font-size="8.7" fill="#123146" text-anchor="start" id="panel-c">c</text>
+  <text x="20" y="251" font-family="Arial" font-weight="700" font-size="8.1" fill="#123146" text-anchor="start">Reservoir stratification</text>
+  <text x="148" y="251" font-family="Arial" font-weight="400" font-size="7.5" fill="#36596c" text-anchor="start">Monday forecast</text>
+  <rect x="209" y="240.6" width="49" height="14" fill="#eaf3fa" rx="1.7" />
+  <text x="233.5" y="250.8" font-family="Arial" font-weight="700" font-size="7.8" fill="#135a8e" text-anchor="middle">No onset</text>
+  <text x="307" y="251" font-family="Arial" font-weight="700" font-size="7.5" fill="#36596c" text-anchor="middle">Density criterion</text>
+  <g id="clock-c" transform="translate(365 248.3) scale(0.83)">
+    <circle cx="0" cy="0" r="5.35" fill="#ffffff" stroke="#135a8e" stroke-width="0.95" />
+    <path d="M-4.2 0h.7M4.2 0h-.7M0 4.2v-.7" fill="none" stroke="#135a8e" stroke-width="0.78" />
+    <path d="M0 0v-4.15" fill="none" stroke="#123146" stroke-width="0.86" id="clock-c-minute" />
+    <path d="M0 0v-2.75" fill="none" stroke="#123146" stroke-width="1.5" id="clock-c-hour" />
+    <circle cx="0" cy="0" r="0.96" fill="#135a8e" />
+  </g>
+  <text x="376" y="251" font-family="Arial" font-weight="700" font-size="7.55" fill="#123146" text-anchor="start">Friday morning</text>
+  <text x="435" y="251" font-family="Arial" font-weight="400" font-size="7.45" fill="#36596c" text-anchor="start">Assign crews</text>
+  <path d="M6 258 L504 258" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <text x="54" y="270" font-family="Arial" font-weight="400" font-size="7.35" fill="#36596c" text-anchor="middle">Thursday data</text>
+  <text x="426" y="270" font-family="Arial" font-weight="400" font-size="7.35" fill="#36596c" text-anchor="middle">Evidence of Tuesday onset</text>
+  <text x="125" y="270" font-family="Arial" font-weight="400" font-size="7.4" fill="#36596c" text-anchor="middle">Monday</text>
+  <text x="185" y="270" font-family="Arial" font-weight="700" font-size="7.4" fill="#36596c" text-anchor="middle">Tuesday</text>
+  <text x="245" y="270" font-family="Arial" font-weight="700" font-size="7.4" fill="#36596c" text-anchor="middle">Wednesday</text>
+  <text x="305" y="270" font-family="Arial" font-weight="700" font-size="7.4" fill="#36596c" text-anchor="middle">Thursday</text>
+  <path d="M6 275 L504 275" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+  <path d="M347 262 L347 329" fill="none" stroke="#36596c" stroke-width="0.78" stroke-dasharray="2 2" />
+  <rect x="6" y="279" width="93" height="19" fill="#e5f3ef" rx="1" />
+  <text x="52.5" y="290.95" font-family="Arial" font-weight="700" font-size="7.7" fill="#006267" text-anchor="middle" id="link-early">On time</text>
+  <g id="profile-early-monday" transform="translate(115 288.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#eaf3fa" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#135a8e" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#135a8e" stroke-width="0.83" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#135a8e" stroke="#135a8e" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#135a8e" stroke="#135a8e" stroke-width="0.73" />
+  </g>
+  <text x="124.1" y="291" font-family="Arial" font-weight="400" font-size="7.45" fill="#135a8e" text-anchor="start">Below</text>
+  <g id="profile-early-tuesday" transform="translate(175 288.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#eaf3fa" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#006267" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#006267" stroke-width="0.83" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+  </g>
+  <text x="184.1" y="291" font-family="Arial" font-weight="700" font-size="7.45" fill="#006267" text-anchor="start">Met</text>
+  <g id="profile-early-wednesday" transform="translate(235 288.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#eaf3fa" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#006267" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#006267" stroke-width="0.83" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+  </g>
+  <text x="244.1" y="291" font-family="Arial" font-weight="700" font-size="7.45" fill="#006267" text-anchor="start">Met</text>
+  <g id="profile-early-thursday" transform="translate(295 288.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#eaf3fa" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#006267" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#006267" stroke-width="0.83" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+  </g>
+  <text x="304.1" y="291" font-family="Arial" font-weight="700" font-size="7.45" fill="#006267" text-anchor="start">Met</text>
+  <g>
+    <path d="M354 288.5 L372.5 288.5" fill="none" stroke="#006267" stroke-width="0.92" />
+    <path d="M375 288.5 L370.75 286.5 L370.75 290.5Z" fill="#006267" />
+  </g>
+  <text x="436" y="291.2" font-family="Arial" font-weight="700" font-size="8" fill="#006267" text-anchor="middle" id="known-early">Confirmed</text>
+  <rect x="6" y="306" width="93" height="19" fill="#fff1e6" rx="1" />
+  <text x="52.5" y="317.95" font-family="Arial" font-weight="700" font-size="7.7" fill="#92421c" text-anchor="middle" id="link-late">Late</text>
+  <g id="profile-late-monday" transform="translate(115 315.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#eaf3fa" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#135a8e" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#135a8e" stroke-width="0.83" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#135a8e" stroke="#135a8e" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#135a8e" stroke="#135a8e" stroke-width="0.73" />
+  </g>
+  <text x="124.1" y="318" font-family="Arial" font-weight="400" font-size="7.45" fill="#135a8e" text-anchor="start">Below</text>
+  <g id="profile-late-tuesday" transform="translate(175 315.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#eaf3fa" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#006267" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#006267" stroke-width="0.83" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+  </g>
+  <text x="184.1" y="318" font-family="Arial" font-weight="700" font-size="7.45" fill="#006267" text-anchor="start">Met</text>
+  <g id="profile-late-wednesday" transform="translate(235 315.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#eaf3fa" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#006267" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#006267" stroke-width="0.83" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#006267" stroke="#006267" stroke-width="0.73" />
+  </g>
+  <text x="244.1" y="318" font-family="Arial" font-weight="700" font-size="7.45" fill="#006267" text-anchor="start">Met</text>
+  <g id="profile-late-thursday" transform="translate(295 315.5)">
+    <rect x="-6.4" y="-8.1" width="12.8" height="16.2" fill="#ffffff" rx="1.1" />
+    <path d="M-5 -6 Q-2.5 -7.5 0 -6 T5 -6" fill="none" stroke="#36596c" stroke-width="0.69" />
+    <path d="M0 -3.6 L0 5" fill="none" stroke="#36596c" stroke-width="0.83" stroke-dasharray="1.2 1.4" />
+    <circle cx="0" cy="-3.5" r="1.55" fill="#ffffff" stroke="#36596c" stroke-width="0.73" />
+    <circle cx="0" cy="5" r="1.55" fill="#ffffff" stroke="#36596c" stroke-width="0.73" />
+  </g>
+  <text x="304.1" y="318" font-family="Arial" font-weight="400" font-size="7.45" fill="#92421c" text-anchor="start">Due later</text>
+  <g>
+    <path d="M354 315.5 L372.5 315.5" fill="none" stroke="#92421c" stroke-width="0.92" />
+    <path d="M375 315.5 L370.75 313.5 L370.75 317.5Z" fill="#92421c" />
+  </g>
+  <text x="436" y="318.2" font-family="Arial" font-weight="700" font-size="8" fill="#92421c" text-anchor="middle" id="known-late">Unresolved</text>
+  <path d="M6 302 L504 302" fill="none" stroke="#b5cad2" stroke-width="0.6" />
+</svg>

@@ -1,0 +1,85 @@
+panel,case,variable,unit,index,value
+a,I,daily_mean_head,m,shallow,10.0
+a,I,daily_mean_head,m,deep,9.9
+b,I,stage_by_hour,m,6,2.2
+b,I,stage_by_hour,m,7,3.0
+b,I,stage_by_hour,m,8,3.5
+b,I,stage_by_hour,m,9,3.8
+b,I,stage_by_hour,m,10,4.0
+b,I,stage_by_hour,m,11,3.5
+c,I,ammonium_N_by_hour,mg N/L,0,0.8
+c,I,ammonium_N_by_hour,mg N/L,1,0.8
+c,I,ammonium_N_by_hour,mg N/L,2,0.8
+c,I,ammonium_N_by_hour,mg N/L,3,0.8
+c,I,ammonium_N_by_hour,mg N/L,4,0.8
+c,I,ammonium_N_by_hour,mg N/L,5,0.8
+c,I,ammonium_N_by_hour,mg N/L,6,0.8
+c,I,ammonium_N_by_hour,mg N/L,7,0.8
+c,I,ammonium_N_by_hour,mg N/L,8,0.8
+c,I,ammonium_N_by_hour,mg N/L,9,0.8
+c,I,ammonium_N_by_hour,mg N/L,10,0.8
+c,I,ammonium_N_by_hour,mg N/L,11,2.0
+c,I,ammonium_N_by_hour,mg N/L,12,3.2
+c,I,ammonium_N_by_hour,mg N/L,13,2.0
+c,I,ammonium_N_by_hour,mg N/L,14,0.8
+c,I,ammonium_N_by_hour,mg N/L,15,0.8
+c,I,ammonium_N_by_hour,mg N/L,16,0.8
+c,I,ammonium_N_by_hour,mg N/L,17,0.8
+c,I,ammonium_N_by_hour,mg N/L,18,0.8
+c,I,ammonium_N_by_hour,mg N/L,19,0.8
+c,I,ammonium_N_by_hour,mg N/L,20,0.8
+c,I,ammonium_N_by_hour,mg N/L,21,0.8
+c,I,ammonium_N_by_hour,mg N/L,22,0.8
+c,I,ammonium_N_by_hour,mg N/L,23,0.8
+d,I,river_by_check,detected,1,0
+d,I,river_by_check,detected,2,0
+d,I,river_by_check,detected,3,1
+d,I,river_by_check,detected,4,1
+d,I,river_by_check,detected,5,0
+d,I,supply_by_check,detected,1,0
+d,I,supply_by_check,detected,2,0
+d,I,supply_by_check,detected,3,0
+d,I,supply_by_check,detected,4,0
+d,I,supply_by_check,detected,5,0
+a,II,daily_mean_head,m,shallow,10.0
+a,II,daily_mean_head,m,deep,10.1
+b,II,stage_by_hour,m,6,2.2
+b,II,stage_by_hour,m,7,2.3
+b,II,stage_by_hour,m,8,2.6
+b,II,stage_by_hour,m,9,3.0
+b,II,stage_by_hour,m,10,4.0
+b,II,stage_by_hour,m,11,3.5
+c,II,ammonium_N_by_hour,mg N/L,0,1.0
+c,II,ammonium_N_by_hour,mg N/L,1,1.0
+c,II,ammonium_N_by_hour,mg N/L,2,1.0
+c,II,ammonium_N_by_hour,mg N/L,3,1.0
+c,II,ammonium_N_by_hour,mg N/L,4,1.0
+c,II,ammonium_N_by_hour,mg N/L,5,1.0
+c,II,ammonium_N_by_hour,mg N/L,6,1.0
+c,II,ammonium_N_by_hour,mg N/L,7,1.0
+c,II,ammonium_N_by_hour,mg N/L,8,1.0
+c,II,ammonium_N_by_hour,mg N/L,9,1.0
+c,II,ammonium_N_by_hour,mg N/L,10,1.0
+c,II,ammonium_N_by_hour,mg N/L,11,1.0
+c,II,ammonium_N_by_hour,mg N/L,12,1.0
+c,II,ammonium_N_by_hour,mg N/L,13,1.0
+c,II,ammonium_N_by_hour,mg N/L,14,1.0
+c,II,ammonium_N_by_hour,mg N/L,15,1.0
+c,II,ammonium_N_by_hour,mg N/L,16,1.0
+c,II,ammonium_N_by_hour,mg N/L,17,1.0
+c,II,ammonium_N_by_hour,mg N/L,18,1.0
+c,II,ammonium_N_by_hour,mg N/L,19,1.0
+c,II,ammonium_N_by_hour,mg N/L,20,1.0
+c,II,ammonium_N_by_hour,mg N/L,21,1.0
+c,II,ammonium_N_by_hour,mg N/L,22,1.0
+c,II,ammonium_N_by_hour,mg N/L,23,1.0
+d,II,river_by_check,detected,1,0
+d,II,river_by_check,detected,2,0
+d,II,river_by_check,detected,3,0
+d,II,river_by_check,detected,4,0
+d,II,river_by_check,detected,5,0
+d,II,supply_by_check,detected,1,0
+d,II,supply_by_check,detected,2,0
+d,II,supply_by_check,detected,3,0
+d,II,supply_by_check,detected,4,0
+d,II,supply_by_check,detected,5,0

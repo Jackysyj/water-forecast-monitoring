@@ -1,0 +1,19 @@
+{
+  "basis": "Hypothetical illustration of a decision. These are condition flags, not measured densities. Monday is below the criterion, with no earlier onset in the season. The Monday forecast predicts no onset. The two plans differ only in the arrival of the same observations.",
+  "days": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+  "criterion_met": [0, 1, 1, 1],
+  "consecutive_days": 3,
+  "no_earlier_onset": true,
+  "forecast_onset": false,
+  "staffing_deadline": "Friday morning",
+  "available_at_deadline": {
+    "early": [1, 1, 1, 1],
+    "late": [1, 1, 1, 0]
+  },
+  "note": "The initial Monday value and the Tuesday and Wednesday summaries reach the operator in both cases. Only the last pair arrives after the decision in the late case. Other evidence does not establish that missing result.",
+  "patterns": {
+    "alternate": [1, 0],
+    "cluster": [1, 1, 1, 0, 0, 0]
+  },
+  "patterns_note": "A separate scheduling illustration in the text. Choose one uniform starting phase per repeating sequence. Examine completeness for a fixed three-day interval, not the probability of a real event or of determining a first-ever onset."
+}

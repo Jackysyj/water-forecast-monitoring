@@ -1,0 +1,9 @@
+plan,phase,phases,day_1,day_2,day_3,profiles,all_three,none
+alternate,0,2,1,0,1,2,0,0
+alternate,1,2,0,1,0,1,0,0
+cluster,0,6,1,1,1,3,1,0
+cluster,1,6,1,1,0,2,0,0
+cluster,2,6,1,0,0,1,0,0
+cluster,3,6,0,0,0,0,0,1
+cluster,4,6,0,0,1,1,0,0
+cluster,5,6,0,1,1,2,0,0
